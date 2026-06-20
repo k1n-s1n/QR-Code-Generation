@@ -1,0 +1,40 @@
+--- INITIALIZATION ---
+Starting process for input string
+DATA: We've succeeded!
+
+--- STEP 1 ---
+Mode (Byte) and Length Indicator
+DATA: Mode: 0100, Byte Len: 16 (00010000)
+
+--- STEP 2 ---
+Gridded Binary (UTF-8)
+DATA: 01010111011001010010011101110110011001010010000001110011011101010110001101100011011001010110010101100100011001010110010000100001
+
+--- CAPACITY CHECK ---
+Total Bits Before Padding
+DATA: 140 / 152
+
+--- STEP 3 ---
+Final Padded Bitstream
+DATA: 01000001000001010111011001010010011101110110011001010010000001110011011101010110001101100011011001010110010101100100011001010110010000100001000011101100
+
+--- STEP 4 ---
+Codeword Representation (Data + EC)
+DATA: [65, 5, 118, 82, 119, 102, 82, 7, 55, 86, 54, 54, 86, 86, 70, 86, 66, 16, 236, 251, 105, 81, 232, 242, 172, 158]
+
+--- STEP 5 ---
+Grid Initialization
+DATA: 21x21 matrix created with Finder and Timing patterns.
+
+--- STEP 6 ---
+Format/Mask Info
+DATA: Format string (Level L, Mask 0) applied to reserved modules.
+
+--- STEP 7 ---
+Masking & Placement
+DATA: Data placed and Mask Pattern 0 applied. Total bits placed: 208
+
+--- SUCCESS ---
+Final QR Array complete
+DATA: Quiet zone (4 modules) added.
+
